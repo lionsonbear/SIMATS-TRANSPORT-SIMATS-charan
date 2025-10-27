@@ -2,6 +2,14 @@
 <html lang="en">
     
 <head>
+    <link rel="manifest" href="/manifest.json">
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("/service-worker.js");
+        }
+    </script>
+    <meta name="theme-color" content="#008CFF">
+
     <style>
         .form-element-container {
             position: relative;
